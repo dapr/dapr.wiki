@@ -1,6 +1,6 @@
 ## July 2019
 
-- [Iteration Plan](#73)
+- [Iteration Plan](https://github.com/actionscore/actions/issues/73#issue)
 - Endgame
 
 ## June 2019
