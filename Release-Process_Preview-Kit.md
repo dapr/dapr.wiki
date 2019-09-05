@@ -11,7 +11,7 @@
    * https://github.com/actions/previewkit/README.md
    * https://github.com/actions/previewkit/doc/README.md
 
-3. Run [Actions Preview Kit Release](https://dev.azure.com/azure-octo/Actions/_build?definitionId=14&_a=summary) pipeline manually
+3. Run [Actions Preview Kit Release](https://dev.azure.com/azure-octo/Actions/_build?definitionId=14&_a=summary) pipeline manually or wait until 11:00PM PST
 
 ## Validation
 
