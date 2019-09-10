@@ -26,3 +26,37 @@ $ git push --tags
 ## Patch release
 1. Work in `release-*` branch
 2. Add tag with [patch] version such as `v0.1.1-alpha.0`
+
+## Release
+
+### Release Actions binaries for standalone users
+
+* Integration build release
+  - Upload zipped binaries to `release/edge` in actionsreleases blob storage.
+
+* Official build release
+  - Upload zipped binaries to `release/v{semver}`
+  - Update all files in `release/latest` in actionsrelease blob storage (only if git version tag is created)
+
+### Release Actions Docker Images
+
+* Integration build release
+  - Linux AMD64 : Publish docker image with `edge` tag. e.g. `actionscore/actions:edge`
+  - Linux ARM : Publish docker image with `edge-arm` tag. e.g. `actionscore/actions:edge-arm`
+
+* Official build release
+  - Linux AMD64: publish docker image with `v{semver}` tag and `latest` tag
+  - Linux ARM: publish docker image with `v{semver}-arm` tag and `latest-arm` tag
+
+### Release Helm manifest
+
+* Integration build release	
+  - Modify the helm template to point the actions docker image to `actionscore/actions:edge` and generate manifest
+  - Upload manifest to `manifest/edge` in actionsreleases blob storage
+
+* Official build release
+  - modify actions image location to `actionscore/actions:v{semver}` in helm manifest and upload the manifest under `manifest/v{semver}` and `manifest/latest` in actionsreleases blob storage
+
+### GitHub Release
+
+Only official build release will be released to [GitHub Release](https://github.com/actionscore/actions/releases)
