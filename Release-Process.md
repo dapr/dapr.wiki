@@ -1,20 +1,24 @@
 Actions is deployed to docker registry and GitHub release via azure pipelines automatically.
 
 ## Release Steps
-1. Endgame started
-2. Created the initial release note under [./docs/release_note](https://github.com/actionscore/actions/tree/master/docs/release_notes) : `./docs/release_notes/v1.0.0-alpha.md`
-3. Checkout from master to `release-{semver}` branch without versioning tag: `release-v1.0.0` without `-alpha`
-4. Push `release-{semver}` branch
-5. Azure pipelines is triggered to build new image
-   * docker image: actionscore/actions:v{semver}-{tag} : `actionscore/actions:v1.0.0-alpha`
-   * binaries: release/v{semver}-{tag} in actionsreleases blob storage 
-   * helm chart: manifest/v{semver}-{tag}
-6. Bug bash with the specific version tag instead of using `:latest` tag build
-7. Fix all issues during bug bash
-8. When there are no more additional critical issues, finalize the [release note](https://github.com/actionscore/actions/tree/master/docs/release_notes)
-9. Release version tag `v{semver}-{tag}` : `v1.0.0-alpha`
+1. Endgame starts
+2. Create branch `release-<major>.<minor>` from `master` and push the branch. e.g. `release-0.1`
+3. Add pre-release version tag(with suffix `-alpha.0` e.g. `v0.1.0-alpha.0`) and push the tag
 ```
-git tag v1.0.0-alpha
-git push upstream v1.0.0-alpha
+git tag v0.1.0-alpha.0
 ```
-10. Azure pipelines builds new binaries and push docker images with `latest` and `latest-arm` tag
+4. Azure pipeline creates new build and push the images with only version tag
+   * docker image: actionscore/actions:v{semver} : `actionscore/actions:v0.1.0-alpha.0`
+   * binaries: release/v{semver} in actionsreleases blob storage 
+   * helm chart: manifest/v{semver}
+5. Test and validate the functionalities with the specific version
+6. If there are regressions and bugs, 
+   1) Fix them in release-* branch and merge back to master
+   2) Create new pre-release version tag(with suffix `-alpha.1`, `-alpha.2`, etc)
+   3) Repeat 5 and 6 until all bugs are fixed
+7. If all bugs are fixed, create release note under [./docs/release_note](https://github.com/actionscore/actions/tree/master/docs/release_notes)
+8. Run Actions Release manually on the pipeline.
+
+## Patch release
+1. Work in `release-*` branch
+2. Add tag with [patch] version such as `v0.1.1-alpha.0`
