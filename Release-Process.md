@@ -8,7 +8,8 @@
 2. Create branch `release-<major>.<minor>` from `master` and push the branch. e.g. `release-0.1`
 3. Add pre-release version tag(with suffix `-alpha.0` e.g. `v0.1.0-alpha.0`) and push the tag
 ```
-git tag v0.1.0-alpha.0
+$ git tag "v0.1.0-alpha.0" -m "v0.1.0-alpha.0"
+$ git push --tags
 ```
 4. Azure pipeline creates new build and push the images with only version tag
    * docker image: actionscore/actions:v{semver} : `actionscore/actions:v0.1.0-alpha.0`
