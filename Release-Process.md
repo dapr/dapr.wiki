@@ -1,4 +1,7 @@
-Actions is deployed to docker registry and GitHub release via azure pipelines automatically.
+## Goals
+
+* Keep master branch in a working state
+* Deliver the stable version to user safely
 
 ## Release Steps
 1. Endgame starts
