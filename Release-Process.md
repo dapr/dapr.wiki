@@ -27,7 +27,7 @@ $ git push --tags
 1. Work in `release-*` branch
 2. Add tag with [patch] version such as `v0.1.1-alpha.0`
 
-## Release
+## Published artifacts
 
 ### Release Actions binaries for standalone users
 
