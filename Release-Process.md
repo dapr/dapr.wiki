@@ -17,9 +17,9 @@ $ git push --tags
    * helm chart: manifest/v{semver}
 5. Test and validate the functionalities with the specific version
 6. If there are regressions and bugs, 
-   1) Fix them in release-* branch and merge back to master
-   2) Create new pre-release version tag(with suffix `-alpha.1`, `-alpha.2`, etc)
-   3) Repeat 5 and 6 until all bugs are fixed
+   * Fix them in release-* branch and merge back to master
+   * Create new pre-release version tag(with suffix `-alpha.1`, `-alpha.2`, etc)
+   * Repeat 5 and 6 until all bugs are fixed
 7. If all bugs are fixed, create release note under [./docs/release_note](https://github.com/actionscore/actions/tree/master/docs/release_notes) : `v0.1.0-alpha.2.md`
 8. Run Actions Release manually on the pipeline.
 
