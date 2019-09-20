@@ -22,6 +22,11 @@ $ git push --tags
    * Repeat 5 and 6 until all bugs are fixed
 7. If all bugs are fixed, create release note under [./docs/release_note](https://github.com/actionscore/actions/tree/master/docs/release_notes) : `v0.1.0-alpha.2.md`
 8. Run Actions Release manually on the pipeline.
+   * Go to Azure Pipeline
+   * Run pipeline
+   * Put `refs/tags/[version]` to `Branch/tag`
+   * Add `LATEST_RELEASE` variable with `true` value
+   * Start Release
 
 ## Patch release
 1. Work in `release-*` branch
