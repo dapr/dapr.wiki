@@ -1,7 +1,8 @@
 ## September 2019
 
 - [Iteration Plan](https://github.com/actionscore/actions/issues/359)
-- [Endgame]()
+- [Endgame #1]()
+- [Endgame #2]()
 
 ## August 2019
 
