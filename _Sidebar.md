@@ -1,4 +1,3 @@
-- [Roadmap](https://microsoft.sharepoint.com/:w:/t/actionsvt/EfZ2AhPMFmJCtrLxKtZiAFkB6CuUHPvEfIfjkSw0kgCgmQ?e=vndq2a)
 - [Iteration Plans](https://github.com/actionscore/actions/wiki/Iteration-Plans)
 - [Release Process](https://github.com/actionscore/actions/wiki/Release-Process)
 - [Release Process For Preview Kit](https://github.com/actionscore/actions/wiki/Release-Process_Preview-Kit)
