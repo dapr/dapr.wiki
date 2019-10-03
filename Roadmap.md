@@ -1,5 +1,7 @@
 # Dapr Roadmap
 
+This is the tentative roadmap for Dapr.
+
 ## Themes
 
 - **Production ready** - working towards general availability
