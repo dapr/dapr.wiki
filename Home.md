@@ -1,1 +1,1 @@
-Welcome to the actions wiki!
+Welcome to the Dapr wiki!
