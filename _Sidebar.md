@@ -7,3 +7,5 @@
 - [Guidelines](https://github.com/dapr/dapr/blob/master/CONTRIBUTING.md)
 
 **Documentation**
+
+- [Docs Repo](https://github.com/dapr/docs)
