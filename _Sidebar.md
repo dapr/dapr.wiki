@@ -1,9 +1,11 @@
-- [Roadmap](https://github.com/actionscore/actions/wiki/Roadmap)
-- [Iteration Plans](https://github.com/actionscore/actions/wiki/Iteration-Plans)
-- [Release Process](https://github.com/actionscore/actions/wiki/Release-Process)
-- [Release Process For Preview Kit](https://github.com/actionscore/actions/wiki/Release-Process_Preview-Kit)
+- [Roadmap](https://github.com/dapr/dapr/wiki/Roadmap)
+- [Iteration Plans](https://github.com/dapr/dapr/wiki/Iteration-Plans)
+- [Release Process](https://github.com/dapr/dapr/wiki/Release-Process)
+- [Release Process For Preview Kit](https://github.com/dapr/dapr/wiki/Release-Process_Preview-Kit)
 - Development Process
 
 **Contributing**
+
+- [Guidelines](https://github.com/dapr/dapr/blob/master/CONTRIBUTING.md)
 
 **Documentation**
