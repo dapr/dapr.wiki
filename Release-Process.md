@@ -17,7 +17,8 @@ $ git push --tags
    * Fix them in release-* branch and merge back to master
    * Create new release candidate version tag(with suffix `-rc.1`, `-rc.2`, etc)
    * Repeat 4 and 5 until all bugs are fixed
-6. (Required only for [Dapr Release](https://github.com/dapr/dapr/releases))If all bugs are fixed, create release note under [./docs/release_note](https://github.com/dapr/dapr/tree/master/docs/release_notes) : `v0.1.0.md`
+6. (Required only for [Dapr Release](https://github.com/dapr/dapr/releases)) If all bugs are fixed, create release note under [./docs/release_note](https://github.com/dapr/dapr/tree/master/docs/release_notes) : `v0.1.0.md`
+   - Currently, the release notes for CLI and SDKs are not required
 7. Add the final release version tag without `*-rc.*`
 ```
 $ git tag "v0.1.0" -m "v0.1.0"
