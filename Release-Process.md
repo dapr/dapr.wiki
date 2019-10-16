@@ -31,7 +31,7 @@ $ git push --tags
 
 ## Published artifacts
 
-### Release Actions Docker Images
+### Release Dapr Docker Images
 
 * DockerHub Organization
   - Dapr Runtime : https://hub.docker.com/u/daprio
