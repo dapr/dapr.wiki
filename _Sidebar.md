@@ -7,7 +7,7 @@
 **Contributing**
 
 - [Guidelines](https://github.com/dapr/dapr/blob/master/CONTRIBUTING.md)
-- [Development Guide](https://github.com/dapr/dapr/blob/master/docs/development/development.md)
+- [Development Guide](https://github.com/dapr/dapr/tree/master/docs/development)
 
 **Documentation**
 
