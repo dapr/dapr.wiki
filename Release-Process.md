@@ -4,22 +4,21 @@
 * Deliver the stable version to user safely
 
 ## Release Steps
-1. Release starts
-2. Create branch `release-<major>.<minor>` from `master` and push the branch. e.g. `release-0.1`
-3. Add release candidate version tag(with suffix `-rc.0` e.g. `v0.1.0-rc.0`) and push the tag
+1. Create branch `release-<major>.<minor>` from `master` and push the branch. e.g. `release-0.1`
+2. Add release candidate version tag(with suffix `-rc.0` e.g. `v0.1.0-rc.0`) and push the tag
 ```
 $ git tag "v0.1.0-rc.0" -m "v0.1.0-rc.0"
 $ git push --tags
 ```
-4. Azure pipeline creates new build and push the images with only version tag
+3. Azure pipeline creates new build and push the images with only version tag
    * docker image: daprio/dapr:{semver} : `daprio/dapr:v0.1.0-rc.0`
-5. Test and validate the functionalities with the specific version
-6. If there are regressions and bugs, 
+4. Test and validate the functionalities with the specific version
+5. If there are regressions and bugs, 
    * Fix them in release-* branch and merge back to master
    * Create new release candidate version tag(with suffix `-rc.1`, `-rc.2`, etc)
-   * Repeat 5 and 6 until all bugs are fixed
-7. If all bugs are fixed, create release note under [./docs/release_note](https://github.com/dapr/dapr/tree/master/docs/release_notes) : `v0.1.0.md`
-8. Add the final release version tag without `*-rc.*`
+   * Repeat 4 and 5 until all bugs are fixed
+6. (Required only for [Dapr Release](https://github.com/dapr/dapr/releases))If all bugs are fixed, create release note under [./docs/release_note](https://github.com/dapr/dapr/tree/master/docs/release_notes) : `v0.1.0.md`
+7. Add the final release version tag without `*-rc.*`
 ```
 $ git tag "v0.1.0" -m "v0.1.0"
 $ git push --tags
