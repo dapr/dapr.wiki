@@ -2,6 +2,7 @@
 - [Roadmap](https://github.com/dapr/dapr/wiki/Roadmap)
 - [Iteration Plans](https://github.com/dapr/dapr/wiki/Iteration-Plans)
 - [Release Process](https://github.com/dapr/dapr/wiki/Release-Process)
+- [FAQ](https://github.com/dapr/dapr/wiki/FAQ)
 - [Feedback and Help](https://github.com/dapr/dapr/wiki/Feedback-and-Help)
 
 **Contributing**
