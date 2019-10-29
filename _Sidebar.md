@@ -1,6 +1,6 @@
 - [Home](https://github.com/dapr/dapr/wiki/Home)
 - [Roadmap](https://github.com/dapr/dapr/wiki/Roadmap)
-- [Iteration Plans](https://github.com/dapr/dapr/wiki/Iteration-Plans)
+- [Iteration Plans](https://github.com/dapr/dapr/wiki/Milestone-&-Iteration-Plans)
 - [Release Process](https://github.com/dapr/dapr/wiki/Release-Process)
 - [FAQ](https://github.com/dapr/dapr/wiki/FAQ)
 - [Feedback and Help](https://github.com/dapr/dapr/wiki/Feedback-and-Help)
