@@ -24,7 +24,7 @@ $ git push --tags
 $ git tag "v0.1.0" -m "v0.1.0"
 $ git push --tags
 ```
-8. Once you push the tag, Azure pipeline will build and publish release to GitHub Release
+8. Once you push the tag, GitHub Actions will build and publish release to GitHub Release
 
 ## Patch release
 1. Work in `release-*` branch
