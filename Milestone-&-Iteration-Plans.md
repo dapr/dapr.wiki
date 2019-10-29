@@ -1,4 +1,4 @@
-## November milestones 2019
+## November 2019 milestones
 - [Dapr 0.2.x](https://github.com/dapr/dapr/milestone/5)
 - [Components Contrib 0.1.x](https://github.com/dapr/components-contrib/milestone/1)
 - [CLI 0.1.2](https://github.com/dapr/cli/milestone/1)
