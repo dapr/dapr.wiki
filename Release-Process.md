@@ -10,7 +10,7 @@
 $ git tag "v0.1.0-rc.0" -m "v0.1.0-rc.0"
 $ git push --tags
 ```
-3. Azure pipeline creates new build and push the images with only version tag
+3. GitHub Actions creates new build and push the images with only version tag
    * docker image: daprio/dapr:{semver} : `daprio/dapr:v0.1.0-rc.0`
 4. Test and validate the functionalities with the specific version
 5. If there are regressions and bugs, 
