@@ -85,6 +85,7 @@ $ git tag "v0.1.0" -m "v0.1.0"
 $ git push --tags
 ```
 3. Add doc and runtime versions [docs versions](https://github.com/dapr/docs#document-versions) in README.md in master branch
+4. Update all docker image tags to `edge` in the deployment yaml files. 
 
 ### Patch release
 1. Add tag with [patch] version such as `v0.1.1` in master branch
