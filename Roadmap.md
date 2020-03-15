@@ -19,10 +19,10 @@ This is the tentative roadmap for Dapr.
 See Community Components Contrib Roadmap.
 
 ### Secrets
-- Code level secrets API
+- ~~Code level secrets API~~
 
 ### Diagnostics and tracing
-- Define exporters as Components
+- ~~Define exporters as Components~~
 
 ## Actor Runtime
 - Event-driven Actor activation
@@ -35,8 +35,8 @@ See Community Components Contrib Roadmap.
 | Go                    | Oct 19                | Q1 2020         |
 | Python                | Oct 19                | Nov 2019        |
 | JavaScript/Typescript | Oct 19                | Q1 2020         |
-| Dotnet Core/C#        | Oct 19                | Nov 2019        |
-| Java/Scala            | Oct 19                | Q1 2020         |
+| ~~Dotnet Core/C#~~        | Oct 19                | Nov 2019        |
+| ~~Java/Scala~~            | Oct 19                | Q1 2020         |
 | Ruby                  | Oct 19                | Q1 2020         |
 | C++                   | Oct 19                | Q2 2020         |
 | Rust                  | Oct 19 - Experimental |                 |
@@ -44,5 +44,5 @@ See Community Components Contrib Roadmap.
 ## Integration with other frameworks
 
 ### ASP.NET Core
-- Stateful ASP.NET Core Controllers
-- Pub/Sub capability for ASP.NET Core Controllers
+- ~~Stateful ASP.NET Core Controllers~~
+- ~~Pub/Sub capability for ASP.NET Core Controllers~~
