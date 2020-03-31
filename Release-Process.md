@@ -11,7 +11,7 @@ $ git tag "v0.1.0-rc.0" -m "v0.1.0-rc.0"
 $ git push --tags
 ```
 3. Test and validate the functionalities with the specific version
-   - Run [one-liner installer](https://github.com/dapr/cli#installing-dapr-cli) to install the latest version of CLI
+   - Download the [latest Dapr CLI](https://github.com/dapr/cli/releases) and install it to `/usr/local/bin/` or `c:\dapr\` based on your OS.
 4. If there are regressions and bugs, 
    * Fix them in release-* branch and merge back to master
    * Create new release candidate version tag(with suffix `-rc.1`, `-rc.2`, etc)
@@ -58,12 +58,10 @@ $ git push --tags
   - Dapr Samples : https://hub.docker.com/u/dapriosamples
 
 * Integration build release
-  - Linux AMD64 : Publish docker image with `edge` tag. e.g. `daprio/dapr:edge`
-  - Linux ARM : Publish docker image with `edge-arm` tag. e.g. `daprio/dapr:edge-arm`
+  - Linux AMD64/ARM : Publish docker image with `edge` tag. e.g. `daprio/dapr:edge`
 
 * Official build release
-  - Linux AMD64: publish docker image with `v{semver}` tag and `latest` tag
-  - Linux ARM: publish docker image with `v{semver}-arm` tag and `latest-arm` tag
+  - Linux AMD64/ARM: publish docker image with `v{semver}` tag and `latest` tag
 
 ## docs repo - release steps
 1. Pull the latest docs master branch
