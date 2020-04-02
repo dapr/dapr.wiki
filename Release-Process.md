@@ -77,13 +77,15 @@ $ git push --tags
 
 ## samples repo - release steps
 1. Pull the latest samples master branch
-2. Add version tag and push the tag
+2. Create branch release-<major>.<minor> from master and push the branch. e.g. release-0.1
+3. Update all docker image tags to `<major>.<minor>.<patch>` in the deployment yaml files.
+4. Add version tag and push the tag
 ```
 $ git tag "v0.1.0" -m "v0.1.0"
 $ git push --tags
 ```
-3. Add doc and runtime versions [docs versions](https://github.com/dapr/docs#document-versions) in README.md in master branch
-4. Update all docker image tags to `edge` in the deployment yaml files. 
+5. GitHub Actions creates and pushes the images with version tag
+6. Add doc and runtime versions [docs versions](https://github.com/dapr/docs#document-versions) in README.md in master branch 
 
 ### Patch release
 1. Add tag with [patch] version such as `v0.1.1` in master branch
