@@ -78,7 +78,7 @@ $ git push --tags
 ## samples repo - release steps
 1. Pull the latest samples master branch
 2. Create branch release-<major>.<minor> from master and push the branch. e.g. release-0.1
-3. Update all docker image tags to `<major>.<minor>.<patch>` in the deployment yaml files.
+3. Update all docker image tags to `<major>.<minor>.<patch>` in the deployment yaml files and commit the changes.
 4. Add version tag and push the tag
 ```
 $ git tag "v0.1.0" -m "v0.1.0"
