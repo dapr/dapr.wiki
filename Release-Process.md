@@ -85,7 +85,7 @@ $ git tag "v0.1.0" -m "v0.1.0"
 $ git push --tags
 ```
 5. GitHub Actions creates and pushes the images with version tag
-6. Add doc and runtime versions [docs versions](https://github.com/dapr/docs#document-versions) in README.md in master branch 
+6. Add [samples and runtime versions](https://github.com/dapr/samples#supported-dapr-runtime-version) in README.md in master branch 
 
 ### Patch release
 1. Add tag with [patch] version such as `v0.1.1` in master branch
