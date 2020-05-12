@@ -88,4 +88,4 @@ $ git push --tags
 6. Add [samples and runtime versions](https://github.com/dapr/samples#supported-dapr-runtime-version) in README.md in master branch 
 
 ### Patch release
-1. Add tag with [patch] version such as `v0.1.1` in master branch
+1. Add tag with [patch] version such as `v0.1.1` in release branch `release-0.1`
